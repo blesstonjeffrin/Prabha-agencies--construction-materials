@@ -1,0 +1,6 @@
+{
+  "name": "Prabha Agencies — Construction Materials & Services",
+  "description": "Prabha Agencies full-stack e-commerce marketplace and construction services platform for building materials, contracting, interior design, and renovation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
